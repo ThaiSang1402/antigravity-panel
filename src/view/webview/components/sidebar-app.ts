@@ -32,6 +32,7 @@ declare global {
 import './folder-tree.js';
 import './credits-bar.js';
 import './user-info-card.js';
+import './mini-game.js';
 import './sidebar-footer.js';
 import { TooltipManager } from '../utils/tooltip-manager.js';
 
@@ -326,6 +327,8 @@ export class SidebarApp extends LitElement {
         ></quota-dashboard>
         
         <usage-chart .data=${this._chartData}></usage-chart>
+
+        <mini-game></mini-game>
         
         ${this._showCreditsCard ? html`
           <credits-bar
