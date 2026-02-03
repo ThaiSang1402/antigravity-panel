@@ -1,0 +1,106 @@
+/**
+ * Mini Game Styles
+ */
+
+.mini-game {
+  padding: 10px 12px;
+  margin: 8px 6px;
+  background: var(--vscode-sideBar-background);
+  border: 1px solid var(--vscode-widget-border, rgba(255, 255, 255, 0.1));
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+.mini-game-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 6px;
+}
+
+.mini-game-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--vscode-foreground);
+}
+
+.mini-game-subtitle {
+  font-size: 0.75rem;
+  color: var(--vscode-descriptionForeground);
+}
+
+.mini-game-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--vscode-foreground);
+  margin-bottom: 8px;
+}
+
+.mini-game-board {
+  position: relative;
+  height: 120px;
+  border-radius: 6px;
+  background: linear-gradient(145deg, rgba(0, 122, 204, 0.08), rgba(204, 0, 102, 0.06));
+  border: 1px dashed var(--vscode-widget-border, rgba(255, 255, 255, 0.12));
+  overflow: hidden;
+}
+
+.mini-game-board.running {
+  border-style: solid;
+}
+
+.mini-game-target {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: var(--vscode-button-background);
+  color: var(--vscode-button-foreground);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.mini-game-target:hover:not(:disabled) {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.mini-game-target:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.mini-game-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--vscode-foreground);
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.mini-game-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.mini-game-button {
+  padding: 4px 10px;
+  border-radius: 4px;
+  border: none;
+  background: var(--vscode-button-background);
+  color: var(--vscode-button-foreground);
+  cursor: pointer;
+  font-size: 0.75rem;
+}
+
+.mini-game-button:hover {
+  background: var(--vscode-button-hoverBackground);
+}
